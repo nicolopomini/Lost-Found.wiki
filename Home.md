@@ -19,6 +19,7 @@ Il sistema utilizzerà i seguenti servizi:
 * API di analisi di linguaggio naturale (es. Google Cloud Natural Language)
 * API di confronto di immagini
 * API di servizi di messaggistica (es. Telegram)
+
 Il sistema fornirà i seguenti servizi:
 * API per segnalare un oggetto smarrito
 * API per ricercare un oggetto smarrito
