@@ -2,6 +2,9 @@
 Il sistema consente agli utenti (importati dal database universitario o registrati direttamente dal sito?) di segnalare il ritrovamento di un oggetto smarrito, o di ricercare un proprio oggetto smarrito.
 Verrà utilizzato da studenti, docenti, ricercatori e dipendenti dell'università, i quali, anzichè appoggiarsi alla classica "portineria", possono usufruire di questo sistema per ricercare/segnalare un oggetto smarrito, e successivamente per mettersi in contatto con chi l'ha ritrovato.
 
+### Mockup 
+https://drive.google.com/file/d/0B7oJsdQbXM-oS1RiSmJzcER0SWc/view?usp=sharing
+
 ### Organizzazione
 Gruppo di 4 persone:
 * Nicolò Pomini (Matricola 180058)
@@ -12,6 +15,7 @@ Gruppo di 4 persone:
 Programma di 2 release, la prima con le funzionalità di base (login, segnalazione di un oggetto smarrito e ricerca), la seconda con funzionalità avanzate (ricerca tramite immagine, chat tra utenti per mettere in contatto chi ricerca con chi segnala, bot con servizi di messaggistica, come Telegram o Messenger). Per ulteriori informazioni sulle storie vedere Waffle (https://waffle.io/nicolopomini/Lost-Found).
 
 Utilizzo di un gruppo Telegram per la comunicazione tra i componenti del gruppo.
+**Branching strategy**: un branch frontend, un branch backend.
 
 ### Componenti / Architettura
 Il sistema utilizzerà i seguenti servizi:
