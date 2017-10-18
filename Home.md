@@ -1,5 +1,5 @@
 ## Creazione di un sistema a livello universitario per la segnalazione e la ricerca di oggetti smarriti.
-Il sistema consente agli utenti (importati dal database universitario o registrati direttamente dal sito?) di segnalare il ritrovamento di un oggetto smarrito, o di ricercare un proprio oggetto smarrito.
+Il sistema consente agli utenti di segnalare il ritrovamento di un oggetto smarrito, o di ricercare un proprio oggetto smarrito.
 Verrà utilizzato da studenti, docenti, ricercatori e dipendenti dell'università, i quali, anzichè appoggiarsi alla classica "portineria", possono usufruire di questo sistema per ricercare/segnalare un oggetto smarrito, e successivamente per mettersi in contatto con chi l'ha ritrovato.
 
 ### Mockup 
@@ -27,7 +27,7 @@ Utilizzo di un gruppo Telegram per la comunicazione tra i componenti del gruppo.
 
 ### Componenti / Architettura
 Il sistema utilizzerà i seguenti servizi:
-* API universitarie(?) per la gestione degli utenti. 
+* API universitarie per la gestione degli utenti. 
 * API di analisi di linguaggio naturale (es. Google Cloud Natural Language)
 * API di confronto di immagini
 * API di servizi di messaggistica (es. Telegram)
