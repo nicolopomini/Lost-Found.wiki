@@ -13,9 +13,9 @@ Gruppo di 4 persone:
 * Damiano Dallapiccola (Matricola 178307) - Frontend developer
 **Release e stories**  
 Programma di 2 release, la prima con le funzionalità di base (login, segnalazione di un oggetto smarrito e ricerca), la seconda con funzionalità avanzate (ricerca tramite immagine, chat tra utenti per mettere in contatto chi ricerca con chi segnala, bot con servizi di messaggistica, come Telegram o Messenger). Per ulteriori informazioni sulle storie vedere Waffle (https://waffle.io/nicolopomini/Lost-Found).
-**Comunicazione**  
+  *Comunicazione*  
 Utilizzo di un gruppo Telegram per la comunicazione tra i componenti del gruppo.
-**Branching strategy**  
+  *Branching strategy*  
 * Branch master che conterrà le due release del software.
 * Branch sviluppo, sul quale verranno effettuati i merge tra i brach periferici e sul quale testeremo i moduli del software
 * Branch frontend 
