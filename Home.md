@@ -36,4 +36,4 @@ Il sistema fornirà i seguenti servizi:
 * API per segnalare un oggetto smarrito
 * API per ricercare un oggetto smarrito
 
-Utilizzo di un database relazionale per il salvataggio delle segnalazioni e delle ricerche
+Utilizzo di un database NoSql per il salvataggio delle segnalazioni e delle ricerche
