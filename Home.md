@@ -20,9 +20,9 @@ Utilizzo di un gruppo Telegram per la comunicazione tra i componenti del gruppo.
 
 **Branching strategy**  
 * Branch master che conterrà le due release del software.
-* Branch sviluppo, sul quale verranno effettuati i merge tra i brach periferici e sul quale testeremo i moduli del software
-* Branch frontend 
-* Branch backend
+* Branch sviluppo, sul quale verrà sviluppata l'applicazione e verranno effettuati i test.
+* Altri eventuali branch paralleli di sviluppo, per consentire il lavoro parallelo.
+* Eventuale branch di hotfix, in caso di risoluzione di bug
 
 
 ### Componenti / Architettura
