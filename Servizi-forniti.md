@@ -1,4 +1,4 @@
-Le API di comparazione delle descrizioni sono:
+I servizi forniti dall'applicazione sono:
 * API per la segnalazione di un oggetto trovato
 * API per la ricerca di un oggetto smarrito
 
