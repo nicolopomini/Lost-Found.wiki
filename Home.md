@@ -27,8 +27,7 @@ Utilizzo di un gruppo Telegram per la comunicazione tra i componenti del gruppo.
 
 ### Componenti / Architettura
 Il sistema utilizzerà i seguenti servizi:
-* API universitarie per la gestione degli utenti. 
-* API di analisi di linguaggio naturale (es. Google Cloud Natural Language)
+* API di analisi di linguaggio naturale (IBM Watson)
 * API di confronto di immagini
 * API di servizi di messaggistica (es. Telegram)
 
