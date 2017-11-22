@@ -1,5 +1,4 @@
 **Componenti**
-Gruppo di 4 persone:
 * Nicolò Pomini (Matricola 180058) - Backend developer
 * Ivan Martini (Matricola 180087) - Frontend developer
 * Damiano Clementel (Matricola 178708) - Backend developer
