@@ -10,7 +10,7 @@ Le API di comparazione delle descrizioni sono:
 ## Risultato
 JSON {<br/>
  _error_: true|false,<br/>
- _users_: [User]</br/>
+ _users_: [User]<br/>
 }
 * _error_ indica se l'inserimento è avvenuto con successo 
 * _users_ è l'array di utenti che hanno superato il controllo sulla comparazione delle segnalazioni
