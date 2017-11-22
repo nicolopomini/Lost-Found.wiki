@@ -4,4 +4,5 @@
   * Componenti
   * Release e stories
   * Comunicazione 
+  * Branching Strategy
 * [Componenti e architettura](https://github.com/nicolopomini/Lost-Found/wiki/Componenti-e-Architettura)
