@@ -6,4 +6,4 @@
   * Comunicazione 
   * Branching Strategy
 * [Componenti e architettura](https://github.com/nicolopomini/Lost-Found/wiki/Componenti-e-Architettura)
-  * [Servizi forniti](https://github.com/nicolopomini/Lost-Found/wiki/Servizi-forniti)
+* [Servizi forniti](https://github.com/nicolopomini/Lost-Found/wiki/Servizi-forniti)
