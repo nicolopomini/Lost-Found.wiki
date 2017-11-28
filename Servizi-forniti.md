@@ -42,7 +42,7 @@ To be defined.. Waiting for Dalla
 ## Risultato
 JSON {<br/>
  _error_: true|false,<br/>
- _users_: [Issue]<br/>
+ _issues_: [Issue]<br/>
 }
 * _error_ indica se l'inserimento è avvenuto con successo 
 * _users_ è l'array di issue che più corrispondono alla segnalazione appena effettuata. Può essere vuoto.
