@@ -3,7 +3,7 @@ I servizi forniti dall'applicazione sono:
 * API per la ricerca di un oggetto smarrito
 
 # Data Types
-## Issue
+## Issue: JSON
 * description
   * Tipo: String
   * Descrizione testuale della issue.
@@ -22,7 +22,7 @@ I servizi forniti dall'applicazione sono:
 * author
   * Tipo: User (vedi sotto)
   * Autore della segnalazione
-## User
+## User: JSON
 To be defined.. Waiting for Dalla
 
 # API per la segnalazione di un oggetto trovato o smarrito
@@ -49,13 +49,19 @@ JSON {<br/>
 
 # API per la ricerca di un oggetto smarrito
 ## GET /issues
-* Descrizione
-* Aula (facoltativo)
-* Data (facoltativo)
+* descrizione
+  * Tipo: String
+  * Descrizione testuale dell'oggetto smarrito o trovato.
+* aula (facoltativo)
+  * Tipo: String
+  * Aula nella quale l'oggetto è stato smarrito/ritrovato
+* data (facoltativo)
+  * Tipo: Date
+  * Data dello smarrimento/ritrovamento.
 ## Risultato
 JSON {<br/>
  _error_: true|false,<br/>
- _user_: User<br/>
+ _issues_: [Issue]<br/>
 }
 * _error_ indica se l'inserimento è avvenuto con successo 
-* _users_ è l'utente che ha segnalato di aver trovato l'oggetto cercato
+* _issues_ è l'array di issue che più corrispondono alla ricerca appena effettuata. Può essere vuoto.
