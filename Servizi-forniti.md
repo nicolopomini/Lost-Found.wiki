@@ -2,21 +2,53 @@ I servizi forniti dall'applicazione sono:
 * API per la segnalazione di un oggetto trovato
 * API per la ricerca di un oggetto smarrito
 
-# API per la segnalazione di un oggetto trovato
-## Input
-* Descrizione
-* Aula (facoltativo)
-* Data (facoltativo)
+# Data Types
+## Issue
+* description
+  * Tipo: String
+  * Descrizione testuale della issue.
+* type
+  * Tipo: enum {'searching'|'found'}
+  * Rappresentano il tipo di segnalazione: 'searching' per la segnalazione di un oggetto smarrito, 'found' per un oggetto trovato.
+* room
+  * Tipo: String | null
+  * Aula nella quale l'oggetto è stato smarrito/ritrovato
+* time
+  * Tipo: Date | null
+  * Data dello smarrimento/ritrovamento.
+* inserted
+  * Tipo: Date
+  * Data dell'inserimento nel sistema.
+* author
+  * Tipo: User (vedi sotto)
+  * Autore della segnalazione
+## User
+To be defined.. Waiting for Dalla
+
+# API per la segnalazione di un oggetto trovato o smarrito
+## POST /issues
+* descrizione
+  * Tipo: String
+  * Descrizione testuale dell'oggetto smarrito o trovato.
+* tipo
+  * Tipo: enum {'searching'|'found'}
+  * Rappresentano il tipo di segnalazione: 'searching' per la segnalazione di un oggetto smarrito, 'found' per un oggetto trovato.
+* aula (facoltativo)
+  * Tipo: String
+  * Aula nella quale l'oggetto è stato smarrito/ritrovato
+* data (facoltativo)
+  * Tipo: Date
+  * Data dello smarrimento/ritrovamento.
 ## Risultato
 JSON {<br/>
  _error_: true|false,<br/>
- _users_: [User]<br/>
+ _users_: [Issue]<br/>
 }
 * _error_ indica se l'inserimento è avvenuto con successo 
-* _users_ è l'array di utenti che hanno superato il controllo sulla comparazione delle segnalazioni
+* _users_ è l'array di issue che più corrispondono alla segnalazione appena effettuata. Può essere vuoto.
 
 # API per la ricerca di un oggetto smarrito
-## Input
+## GET /issues
 * Descrizione
 * Aula (facoltativo)
 * Data (facoltativo)
