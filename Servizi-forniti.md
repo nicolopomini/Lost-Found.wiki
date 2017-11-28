@@ -45,7 +45,7 @@ JSON {<br/>
  _issues_: [Issue]<br/>
 }
 * _error_ indica se l'inserimento è avvenuto con successo 
-* _users_ è l'array di issue che più corrispondono alla segnalazione appena effettuata. Può essere vuoto.
+* _issues_ è l'array di issue che più corrispondono alla segnalazione appena effettuata. Può essere vuoto.
 
 # API per la ricerca di un oggetto smarrito
 ## GET /issues
