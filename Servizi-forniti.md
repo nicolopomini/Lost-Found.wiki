@@ -25,39 +25,49 @@ I servizi forniti dall'applicazione sono:
 ## User: JSON
 To be defined.. Waiting for Dalla
 
-# API per la segnalazione di un oggetto trovato o smarrito
-## POST /issues
+# API per la segnalazione di un oggetto trovato
+## POST /issues/found
 * descrizione
   * Tipo: String
-  * Descrizione testuale dell'oggetto smarrito o trovato.
-* tipo
-  * Tipo: enum {'searching'|'found'}
-  * Rappresentano il tipo di segnalazione: 'searching' per la segnalazione di un oggetto smarrito, 'found' per un oggetto trovato.
+  * Descrizione testuale dell'oggetto trovato.
 * aula (facoltativo)
   * Tipo: String
-  * Aula nella quale l'oggetto è stato smarrito/ritrovato
+  * Aula nella quale l'oggetto è stato ritrovato
 * data (facoltativo)
   * Tipo: Date
-  * Data dello smarrimento/ritrovamento.
+  * Data dello ritrovamento.
 ## Risultato
 JSON {<br/>
  _error_: true|false,<br/>
- _issues_: [Issue]<br/>
+ _issue_: issueid<br/>
 }
 * _error_ indica se l'inserimento è avvenuto con successo 
-* _issues_ è l'array di issue che più corrispondono alla segnalazione appena effettuata. Può essere vuoto.
+* _issue_ è l'id della issue appena inserita
 
-# API per la ricerca di un oggetto smarrito
-## GET /issues
+# API per la segnalazione di un oggetto smarrito
+## POST /issues/search
 * descrizione
   * Tipo: String
-  * Descrizione testuale dell'oggetto smarrito o trovato.
+  * Descrizione testuale dell'oggetto smarrito.
 * aula (facoltativo)
   * Tipo: String
-  * Aula nella quale l'oggetto è stato smarrito/ritrovato
+  * Aula nella quale l'oggetto è stato smarrito
 * data (facoltativo)
   * Tipo: Date
-  * Data dello smarrimento/ritrovamento.
+  * Data dello smarrimento.
+## Risultato
+JSON {<br/>
+ _error_: true|false,<br/>
+ _issue_: issueid<br/>
+}
+* _error_ indica se l'inserimento è avvenuto con successo 
+* _issue_ è l'id della issue appena inserita
+
+# API per la ricerca di segnalazioni corrispondenti alla issue appena inserita
+## GET /issues/:issueid
+* issueid
+  * Tipo: Object_id
+  * Id della issue appena inserita, della quale voglio trovare risultati simili
 ## Risultato
 JSON {<br/>
  _error_: true|false,<br/>
